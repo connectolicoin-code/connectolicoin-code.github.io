@@ -1,0 +1,18 @@
+.oform{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px 24px;margin:0}
+.oform .wide{grid-column:1/-1}
+.oform label{display:block;font-weight:500;font-size:15px;color:#24346E;margin-bottom:6px}
+.oform .opt{font-weight:400;color:#5A4A50}
+.oform input,.oform select,.oform textarea{width:100%;font:400 16px/1.5 Lexend,system-ui,sans-serif;color:#2A1418;background:#FFFDF8;border:2px solid #24346E;border-radius:0;padding:11px 14px;min-height:50px}
+.oform textarea{min-height:130px;resize:vertical;display:block}
+.oform :is(input,select,textarea):focus-visible{outline:3px solid #C2406A;outline-offset:2px}
+.oform [aria-invalid=true]{border-color:#B3234F}
+.oform .err{margin:6px 0 0;font-size:14px;color:#B3234F}
+.oform .err:empty{display:none}
+.oform button{font:600 17px Lexend,system-ui,sans-serif;background:#24346E;color:#F6ECDD;border:0;border-radius:999px;padding:16px 30px;min-height:52px;cursor:pointer}
+.oform button:disabled{opacity:.6;cursor:progress}
+.oform .send{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:center;font-size:15px;color:#3A2A30}
+.oform .trap{position:absolute;left:-9999px}
+.ostatus{margin:0;font-size:16px;line-height:1.5;color:#B3234F}
+.ostatus:empty{display:none}
+.othanks{background:#C9D44A;padding:22px 24px;transform:rotate(-1deg);font:700 30px/1.15 Caveat,cursive;color:#2A1418;width:fit-content;max-width:100%}
+#apply{scroll-margin-top:90px}
